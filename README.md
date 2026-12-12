@@ -1,28 +1,40 @@
-# Lonna Edmond
+# Lonna Edmond, PMP
 
-I build AI systems for a multi-state field construction company. Real data, real users, things break at 6am and I fix them.
+**Business Systems & AI Implementation Lead**  
+I turn scattered workflows, inconsistent data, and manual handoffs into systems people actually use.
 
-The short version: I spent years leading project delivery (50+ accounts, PMP), kept noticing the same operational problems everywhere, and started building software to fix them. Now that software includes an MCP server, automated pipelines, and dashboards people actually check every morning.
+I led nine connected systems and process workstreams during a company separation while day-to-day operations continued. With zero budget for new software, building instead of buying became the practical path. I bring project delivery experience, operational judgment, and hands-on technical implementation to the same problem.
 
-Site: [lonnaedmond.com](https://lonnaedmond.com)
+**[Portfolio](https://www.lonnaedmond.com) · [Flagship dashboard case study](https://www.lonnaedmond.com/work/operations-dashboard) · [LinkedIn](https://www.linkedin.com/in/lonnaedmond)**
 
-## The main thing
+## Start here: production operations intelligence dashboard
 
-**[ai-tooling](https://github.com/LonnaEdmond/ai-tooling)** — a Python/FastMCP server with 31 tools that lets an AI assistant query live business data. Jobs, crews, equipment, invoices, weather. Each tool validates its inputs, checks how fresh its source data is before answering, and logs the call. There's an [interactive showcase](https://ai-tooling-green.vercel.app/) if you want to poke at the tool contracts without cloning anything.
+[**See the full dashboard case study**](https://www.lonnaedmond.com/work/operations-dashboard)
 
-The interesting problems weren't the tools themselves. They were things like: what should a tool return when the underlying spreadsheet was last synced 40 minutes ago? (Answer: the data, plus a staleness warning the model can pass to the user. Silently returning stale numbers is how trust dies.)
+Built a production operational dashboard spanning 20+ jobs, integrating field reporting, estimated and actual quantities, scheduling, fleet, and financial inputs. Deterministic rules handle the job-health scoring; AI-assisted features help explain operational risks against source data.
 
-## Other things that run in production
+- **23.5 hours a week** in estimated combined reporting savings: approximately 20 hours of consolidation and 3.5 hours of newsletter preparation. These are parts of one total, not separate headline claims.
+- A separate 30-minute daily leadership status call was eliminated; its calendar time is not included in the 23.5-hour reporting total.
+- Corrected misleading health flags caused by stale accounting copies, incorrect estimates, and implausible field entries.
+- Documented branch discipline, review checks, deployment, rollback, and production decisions.
 
-- A [field operations dashboard](https://portfolio-command-center-orpin.vercel.app/) that scores every active job on health so the worst problems surface first
-- An [invoicing pipeline](https://1099-invoice-app.vercel.app/) — GPS-verified clock-ins to accounting-ready export. $198K processed so far, 92% approved on first pass
-- A [reporting system](https://reporting-newsletters.vercel.app/) that writes and sends itself at 6am daily. Zero manual minutes since launch
-- Model-fallback routing between Claude and Gemini for an internal AI command bar — when one provider hits quota, it degrades to the cheaper model and says so instead of erroring
+## Additional implementation work
 
-## How I work
+- [**Company separation — nine workstreams**](https://www.lonnaedmond.com/work/transition): led vendor, systems, reporting, and field-workflow changes without stopping the business.
+- [**Retired contractor clock-in build**](https://www.lonnaedmond.com/work/contractor-clock-in): built under zero-budget constraints, then recommended the QuickBooks Time capability already included in the company's package instead of maintaining duplicate software. **Solving the business problem mattered more than keeping my own build.**
+- [**Project Prep Center**](https://www.lonnaedmond.com/work/project-prep-center): deterministic readiness checks, verified supporting records, and visible override states.
+- [**Bilingual Field App**](https://www.lonnaedmond.com/work/field-app): a separate mobile job-information and reporting experience for English- and Spanish-speaking crews.
+- [**Automated operational newsletters**](https://www.lonnaedmond.com/work/newsletters): scheduled audience-specific reports, duplicate protection, delivery logs, and fallback handling.
+- [**AI Operations Tooling**](https://www.lonnaedmond.com/work/ai-tooling) · [**Source code**](https://github.com/LonnaEdmond/ai-tooling): a Python/FastMCP implementation with 31 typed tool contracts, source freshness metadata, recoverable errors, and JSONL audit logs. Its publicly accessible demonstration uses synthetic data.
 
-Agentic tools all day, and I'm deliberately not married to one. Claude Code and Codex for serious build work, Antigravity and Gemini when I'm working in the Google ecosystem (my data layer runs on Sheets and Apps Script), Copilot inline, and I'll throw the same hard problem at DeepSeek or Grok just to see who reasons it differently. The tool rotates; the workflow doesn't: I spec, an agent drafts, I review and test and ship from the terminal. I think this is just what the job is now, so I'd rather say it plainly than pretend I type every line.
+## Tools and approach
 
-Currently working on: an eval suite for the MCP server (golden test set, latency and cost tracking) and retrieval over DOT compliance documents.
+**Systems:** Python, TypeScript, React, SQL, Apps Script, REST APIs, Google Sheets, QuickBooks integrations, Vercel.  
+**AI-assisted development:** FastMCP, Claude, ChatGPT, Gemini, Codex.  
+**Delivery:** Requirements, process analysis, project and program coordination, testing, stakeholder implementation, workflow automation, data quality, and documentation.
 
-Decatur, GA · [LinkedIn](https://www.linkedin.com/in/lonnaedmond)
+**Education:** PMP · M.S. Digital Marketing · Ph.D. in Information Technology (AI concentration, in progress).
+
+Based in Decatur, Georgia. Interested in business systems analysis, AI implementation, and technical program management.
+
+**[See the work](https://www.lonnaedmond.com/work.html) · [Contact](mailto:lonnaedmond1@gmail.com)**
