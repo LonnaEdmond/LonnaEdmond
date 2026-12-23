@@ -7,6 +7,14 @@ I led nine connected systems and process workstreams during a company separation
 
 **[Portfolio](https://www.lonnaedmond.com) · [Flagship dashboard case study](https://www.lonnaedmond.com/work/operations-dashboard) · [LinkedIn](https://www.linkedin.com/in/lonnaedmond)**
 
+## AI evaluation and tool selection
+
+I start with the work a client needs to do. I test how well each tool handles the task, how it fits into existing systems, and where a person needs to review the output. I use those findings to recommend the best fit.
+
+**My hands-on expertise spans Claude, Microsoft Copilot, ChatGPT/GPT, Gemini, Cursor, Codex, Perplexity, NotebookLM, Grok, Muse, and Antigravity.**
+
+For example, I used Claude and ChatGPT to build and troubleshoot a bilingual field app. The app calculates quantities directly from job records and crew reports, so the numbers stay traceable to their source.
+
 ## Start here: production operations intelligence dashboard
 
 [**See the full dashboard case study**](https://www.lonnaedmond.com/work/operations-dashboard)
